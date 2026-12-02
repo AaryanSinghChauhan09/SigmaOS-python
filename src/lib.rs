@@ -28,6 +28,10 @@ pub enum ComponentError {
     Duplicate(String),
 }
 
+pub mod venv;
+
+pub use venv::{Venv, VenvError, VenvManifest};
+
 pub struct ComponentRegistry {
     components: Vec<Component>,
 }
