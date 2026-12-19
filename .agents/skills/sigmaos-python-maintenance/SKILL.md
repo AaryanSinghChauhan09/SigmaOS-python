@@ -1,6 +1,6 @@
 ---
 name: sigmaos-python-maintenance
-description: Maintain SigmaOS-python (system): SigmaOS Python — managed Python runtime & virtual environment bridge
+description: "Maintain SigmaOS-python (system): SigmaOS Python — managed Python runtime & virtual environment bridge"
 ---
 
 # SigmaOS-python Maintenance & Parity Skill
