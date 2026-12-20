@@ -16,8 +16,8 @@ sigma-python --help
 
 Related SigmaOS **data-science** repositories:
 
-- [SigmaOS-pkg-core](../SigmaOS-pkg-core/README.md) — SigmaOS core package manager
-- [SigmaOS-skills](../SigmaOS-skills/README.md) — SigmaOS agent skills registry
+- [SigmaOS-pkg-core](https://github.com/AaryanSinghChauhan09/SigmaOS-pkg-core) — SigmaOS core package manager
+- [SigmaOS-skills](https://github.com/AaryanSinghChauhan09/SigmaOS-skills) — SigmaOS agent skills registry
 
 ## License
 GPL-3.0-or-later
