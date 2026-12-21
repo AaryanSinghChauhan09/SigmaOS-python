@@ -4,7 +4,7 @@ SigmaOS Python — managed Python runtime & virtual environment bridge
 
 ## Overview
 
-`SigmaOS-python` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-python` — SigmaOS Python — managed Python runtime & virtual environment bridge. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
