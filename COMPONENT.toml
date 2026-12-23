@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-python"
 version = "0.1.0"
-category = "data-science"
+category = "Components"
 description = "SigmaOS Python — managed Python runtime & virtual environment bridge"
 language = "rust"
 license = "GPL-3.0-or-later"
